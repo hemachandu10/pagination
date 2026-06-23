@@ -1,0 +1,10 @@
+.search-box{
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(219, 209, 209);
+}
+.search{
+    width: 20%;
+}
